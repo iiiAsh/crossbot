@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrossBot - CrossFix Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Chat Widget Container -->
+    <div id="chatbot-widget" class="chatbot-container">
+        <!-- Chat Header -->
+        <div class="chatbot-header">
+            <div class="chatbot-header-content">
+                <h3 class="chatbot-title">CrossBot</h3>
+                <p class="chatbot-subtitle">Your AI Assistant</p>
+            </div>
+            <button id="close-chat-btn" class="close-btn" aria-label="Close chat">
+                <span>×</span>
+            </button>
+        </div>
+
+        <!-- Chat Messages Container -->
+        <div id="chat-messages" class="chat-messages">
+            <!-- Messages will be dynamically inserted here -->
+        </div>
+
+        <!-- Chat Input Area -->
+        <div class="chat-input-area">
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="user-input" 
+                    class="chat-input" 
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                >
+                <button id="send-btn" class="send-btn" aria-label="Send message">
+                    <span>→</span>
+                </button>
+            </div>
+            <p class="chat-footer-text">Powered by CrossFix</p>
+        </div>
+    </div>
+
+    <!-- Chat Toggle Button (Floating) -->
+    <button id="chatbot-toggle" class="chatbot-toggle" aria-label="Open chat">
+        <span class="chatbot-icon">💬</span>
+    </button>
+
+    <!-- Include Chatbot Logic -->
+    <script src="chatbot.js"></script>
+</body>
+</html>
